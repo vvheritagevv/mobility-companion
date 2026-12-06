@@ -1,4 +1,4 @@
-const CACHE_NAME = "mobility-companion-v1";
+const CACHE_NAME = "mobility-companion-v2";
 
 const FILES = [
     "./",
@@ -7,7 +7,8 @@ const FILES = [
     "./css/style.css",
     "./js/exercises.js",
     "./js/app.js",
-    "./assets/icons/icon.svg"
+    "./assets/icons/icon.svg",
+    "./js/storage.js"
 ];
 
 self.addEventListener("install", event => {

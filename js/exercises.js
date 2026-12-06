@@ -1,5 +1,5 @@
 
-const exercises = [
+const defaultExercises = [
     {
         id: "march",
         name: "March in Place",
