@@ -1,0 +1,172 @@
+:root {
+    color-scheme: dark;
+    --background: #101d25;
+    --surface: #172b36;
+    --surface-light: #223d49;
+    --accent: #65c9a0;
+    --text: #edf3f5;
+    --muted: #a9bbc3;
+    --border: #304854;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: system-ui, sans-serif;
+    line-height: 1.5;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+.app-header {
+    padding: 24px 20px;
+    background: var(--surface);
+}
+
+.app-header h1 {
+    margin: 0;
+    font-size: 1.4rem;
+}
+
+.app-header p,
+.session-card p,
+.exercise-section p {
+    color: var(--muted);
+}
+
+main {
+    max-width: 650px;
+    margin: auto;
+    padding: 20px;
+    padding-bottom: 100px;
+}
+
+.screen {
+    display: none;
+}
+
+.screen.active {
+    display: block;
+}
+
+.session-card,
+.progress-card,
+.exercise-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.primary-button,
+.secondary-button {
+    border: 0;
+    border-radius: 10px;
+    padding: 13px 20px;
+    font-weight: 700;
+    min-height: 48px;
+}
+
+.primary-button {
+    background: var(--accent);
+    color: #10251d;
+}
+
+.secondary-button {
+    background: var(--surface-light);
+    color: var(--text);
+}
+
+.text-button {
+    background: none;
+    border: 0;
+    color: var(--muted);
+    padding: 12px;
+}
+
+.progress-track {
+    height: 8px;
+    background: var(--surface-light);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    width: 0;
+    height: 100%;
+    background: var(--accent);
+    transition: width 0.2s;
+}
+
+.exercise-card h3 {
+    margin: 0 0 6px;
+}
+
+.exercise-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.timer {
+    font-size: 4rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 30px 0;
+    font-variant-numeric: tabular-nums;
+}
+
+.timer-controls {
+    display: flex;
+    gap: 12px;
+}
+
+.timer-controls button {
+    flex: 1;
+}
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-around;
+    padding: 12px 8px max(12px, env(safe-area-inset-bottom));
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+}
+
+.nav-button {
+    background: none;
+    border: 0;
+    color: var(--muted);
+    padding: 10px 16px;
+}
+
+.nav-button.active {
+    color: var(--accent);
+    font-weight: 700;
+}
+
+@media (min-width: 700px) {
+    main {
+        padding-top: 32px;
+    }
+}

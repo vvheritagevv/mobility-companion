@@ -1,0 +1,18 @@
+{
+    "name": "Mobility Companion",
+    "short_name": "Mobility",
+    "description": "Your daily mobility and stretching routine",
+    "start_url": "./",
+    "display": "standalone",
+    "background_color": "#101d25",
+    "theme_color": "#172b36",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "assets/icons/icon.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}

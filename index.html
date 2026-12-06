@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+    <meta name="theme-color" content="#172b36">
+    <meta name="description"
+          content="A simple daily mobility and stretching companion.">
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Mobility Companion</title>
+</head>
+
+<body>
+
+<header class="app-header">
+    <div>
+        <h1>Mobility Companion</h1>
+        <p>Your daily mobility practice</p>
+    </div>
+</header>
+
+<main id="app">
+
+    <section id="today" class="screen active">
+        <div class="session-card">
+            <p class="eyebrow">DAILY ROUTINE</p>
+            <h2>15 Minute Mobility</h2>
+            <p>Ten exercises. One consistent habit.</p>
+
+            <button id="start-session" class="primary-button">
+                Start Routine
+            </button>
+        </div>
+
+        <div class="progress-card">
+            <h3>Today's Progress</h3>
+            <p id="daily-progress">0 of 10 exercises completed</p>
+            <div class="progress-track">
+                <div id="progress-bar"></div>
+            </div>
+        </div>
+
+        <section class="exercise-section">
+            <h3>Today's Exercises</h3>
+            <div id="exercise-list"></div>
+        </section>
+    </section>
+
+    <section id="session" class="screen">
+        <div class="session-card">
+            <p class="eyebrow">CURRENT EXERCISE</p>
+            <h2 id="current-exercise">Ready?</h2>
+            <p id="exercise-instructions"></p>
+
+            <div class="timer" id="timer">00:30</div>
+
+            <div class="timer-controls">
+                <button id="pause-timer" class="secondary-button">
+                    Pause
+                </button>
+                <button id="next-exercise" class="primary-button">
+                    Next
+                </button>
+            </div>
+        </div>
+
+        <button id="exit-session" class="text-button">
+            Exit routine
+        </button>
+    </section>
+
+    <section id="exercises" class="screen">
+        <h2>Exercise Library</h2>
+        <p>Review the exercises and instructions.</p>
+        <div id="library-list"></div>
+    </section>
+
+    <section id="progress" class="screen">
+        <h2>Your Progress</h2>
+        <div class="progress-card">
+            <h3>Consistency</h3>
+            <p id="total-sessions">Completed sessions: 0</p>
+            <p id="current-streak">Current streak: 0 days</p>
+        </div>
+    </section>
+
+</main>
+
+<nav class="bottom-nav">
+    <button data-screen="today" class="nav-button active">
+        Today
+    </button>
+    <button data-screen="exercises" class="nav-button">
+        Exercises
+    </button>
+    <button data-screen="progress" class="nav-button">
+        Progress
+    </button>
+</nav>
+
+<script src="js/exercises.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
