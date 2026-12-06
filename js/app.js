@@ -21,13 +21,30 @@ function renderExercises() {
         <div class="exercise-card">
             <h3>${index + 1}. ${exercise.name}</h3>
             <p>${exercise.description}</p>
-            <p>${exercise.type === "reps" ? exercise.reps : "1 minute"}</p>
+            <p><strong>${exercise.type === "reps" ? exercise.reps : "1 minute"}</strong></p>
+
+            <details>
+                <summary>Exercise instructions</summary>
+
+                <h4>Starting Position</h4>
+                <p>${exercise.setup}</p>
+
+                <h4>Movement</h4>
+                <p>${exercise.movement}</p>
+
+                <h4>What to Focus On</h4>
+                <p>${exercise.focus}</p>
+
+                <h4>Common Mistakes</h4>
+                <p>${exercise.avoid}</p>
+            </details>
         </div>
     `).join("");
 
     $("#exercise-list").innerHTML = html;
     $("#library-list").innerHTML = html;
 }
+
 
 function updateProgress() {
     const count = completed.length;
