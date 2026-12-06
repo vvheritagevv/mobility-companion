@@ -187,17 +187,43 @@
 
     <div id="routine-list"></div>
 </section>
+<section id="progress" class="screen">
+    <h2>Your Progress</h2>
 
-    <section id="progress" class="screen">
-        <h2>Your Progress</h2>
-        <div class="progress-card">
-            <h3>Consistency</h3>
-            <p id="total-sessions">Completed sessions: 0</p>
-            <p id="current-streak">Current streak: 0 days</p>
-            <h3>Recent Sessions</h3>
-            <div id="session-history"></div>
+    <div class="progress-card">
+        <h3>Consistency</h3>
+        <p id="total-sessions">Completed sessions: 0</p>
+        <p id="current-streak">Current streak: 0 days</p>
+
+        <h3>Recent Sessions</h3>
+        <div id="session-history"></div>
+    </div>
+
+    <div class="progress-card">
+        <h3>Data Backup</h3>
+        <p>
+            Export your exercises, routines, and progress history
+            to a backup file. You can restore it later.
+        </p>
+
+        <div class="form-actions">
+            <button id="export-data" class="primary-button">
+                Export Data
+            </button>
+
+            <button id="import-data" class="secondary-button">
+                Import Data
+            </button>
         </div>
-    </section>
+
+        <input
+            type="file"
+            id="import-file"
+            accept=".json,application/json"
+            hidden
+        >
+    </div>
+</section>
 
 </main>
 

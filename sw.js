@@ -1,4 +1,4 @@
-const CACHE_NAME = "mobility-companion-v6";
+const CACHE_NAME = "mobility-companion-v8";
 
 const FILES = [
     "./",

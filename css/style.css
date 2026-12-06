@@ -274,3 +274,24 @@ main {
     max-height: 300px;
     overflow-y: auto;
 }
+
+.routine-exercise-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.routine-exercise-option span {
+    flex: 1;
+}
+
+.routine-order-controls {
+    display: flex;
+    gap: 5px;
+}
+
+.routine-order-controls button {
+    min-width: 36px;
+    padding: 6px 10px;
+}
+
