@@ -33,6 +33,11 @@
             <h2>15 Minute Mobility</h2>
             <p>Ten exercises. One consistent habit.</p>
 
+            <div class="routine-selector">
+              <label for="today-routine">Today's Routine</label>
+              <select id="today-routine"></select>
+            </div>
+
             <button id="start-session" class="primary-button">
                 Start Routine
             </button>
@@ -75,11 +80,113 @@
         </button>
     </section>
 
-    <section id="exercises" class="screen">
-        <h2>Exercise Library</h2>
-        <p>Review the exercises and instructions.</p>
-        <div id="library-list"></div>
+    
+<section id="exercises" class="screen">
+    <h2>Exercise Library</h2>
+    <p>Manage your exercises and instructions.</p>
+
+    <button id="add-exercise" class="primary-button">
+        + Add Exercise
+    </button>
+
+    <form id="exercise-form" class="exercise-form" hidden>
+        <h3 id="form-title">Add Exercise</h3>
+
+        <label for="exercise-name">Exercise Name</label>
+        <input id="exercise-name" name="name" required>
+
+        <label for="exercise-description">Short Description</label>
+        <input id="exercise-description" name="description" required>
+
+        <label for="exercise-category">Category</label>
+        <select id="exercise-category" name="category">
+            <option value="Full Body">Full Body</option>
+            <option value="Hips">Hips</option>
+            <option value="Spine">Spine</option>
+            <option value="Shoulders">Shoulders</option>
+            <option value="Chest">Chest</option>
+            <option value="Ankles">Ankles</option>
+            <option value="Legs">Legs</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label for="exercise-type">Exercise Type</label>
+        <select id="exercise-type" name="type">
+            <option value="timed">Timed</option>
+            <option value="reps">Repetitions</option>
+        </select>
+
+        <label for="exercise-duration">Duration (seconds)</label>
+        <input id="exercise-duration" name="duration"
+               type="number" min="1" value="60" required>
+
+        <label for="exercise-reps">Repetition Target</label>
+        <input id="exercise-reps" name="reps"
+               placeholder="e.g. 8–10 repetitions">
+
+        <label for="exercise-instructions">Instructions</label>
+        <textarea id="exercise-instructions" name="instructions" required></textarea>
+
+        <label for="exercise-setup">Starting Position</label>
+        <textarea id="exercise-setup" name="setup"></textarea>
+
+        <label for="exercise-movement">Movement</label>
+        <textarea id="exercise-movement" name="movement"></textarea>
+
+        <label for="exercise-focus">What to Focus On</label>
+        <textarea id="exercise-focus" name="focus"></textarea>
+
+        <label for="exercise-avoid">Common Mistakes</label>
+        <textarea id="exercise-avoid" name="avoid"></textarea>
+
+        <div class="form-actions">
+            <button type="submit" class="primary-button">
+                Save Exercise
+            </button>
+            <button type="button" id="cancel-exercise"
+                    class="secondary-button">
+                Cancel
+            </button>
+        </div>
+      </form>
+
+      <div id="library-list"></div>
     </section>
+
+
+<section id="routines" class="screen">
+    <h2>My Routines</h2>
+    <p>Create and manage your mobility routines.</p>
+
+    <button id="add-routine" class="primary-button">
+        + Create Routine
+    </button>
+
+    <form id="routine-form" class="exercise-form" hidden>
+        <h3 id="routine-form-title">Create Routine</h3>
+
+        <label for="routine-name">Routine Name</label>
+        <input id="routine-name" required>
+
+        <label for="routine-description">Description</label>
+        <textarea id="routine-description"></textarea>
+        <h4>Select Exercises</h4>
+        <p>Choose exercises to include in this routine.</p>
+
+        <div id="routine-exercise-options"></div>
+        <div class="form-actions">
+            <button type="submit" class="primary-button">
+                Save Routine
+            </button>
+            <button type="button" id="cancel-routine"
+                    class="secondary-button">
+                Cancel
+            </button>
+        </div>
+    </form>
+
+    <div id="routine-list"></div>
+</section>
 
     <section id="progress" class="screen">
         <h2>Your Progress</h2>
@@ -87,6 +194,8 @@
             <h3>Consistency</h3>
             <p id="total-sessions">Completed sessions: 0</p>
             <p id="current-streak">Current streak: 0 days</p>
+            <h3>Recent Sessions</h3>
+            <div id="session-history"></div>
         </div>
     </section>
 
@@ -98,6 +207,9 @@
     </button>
     <button data-screen="exercises" class="nav-button">
         Exercises
+    </button>
+    <button class="nav-button" data-screen="routines">
+        Routines
     </button>
     <button data-screen="progress" class="nav-button">
         Progress

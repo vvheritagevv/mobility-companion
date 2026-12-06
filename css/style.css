@@ -170,3 +170,107 @@ main {
         padding-top: 32px;
     }
 }
+
+.exercise-form {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.exercise-form[hidden] {
+    display: none;
+}
+
+.exercise-form h3 {
+    margin-top: 0;
+}
+
+.exercise-form label {
+    display: block;
+    margin: 16px 0 6px;
+    font-weight: 600;
+}
+
+.exercise-form input,
+.exercise-form select,
+.exercise-form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--background);
+    color: var(--text);
+    font: inherit;
+}
+
+.exercise-form textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.form-actions,
+.exercise-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.form-actions button,
+.exercise-actions button {
+    flex: 1;
+}
+
+.exercise-actions {
+    margin-top: 14px;
+}
+
+.danger-button {
+    background: #713b42;
+    color: white;
+    border: 0;
+    border-radius: 10px;
+    padding: 12px;
+    font-weight: 700;
+    min-height: 44px;
+}
+
+#add-exercise {
+    margin: 10px 0 20px;
+}
+
+.exercise-card details {
+    margin-top: 12px;
+}
+
+.exercise-card summary {
+    cursor: pointer;
+    color: var(--accent);
+    font-weight: 600;
+    padding: 8px 0;
+}
+
+.exercise-card h4 {
+    margin: 14px 0 4px;
+}
+.routine-exercise-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.routine-exercise-option input {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--accent);
+}
+
+#routine-exercise-options {
+    margin: 12px 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
